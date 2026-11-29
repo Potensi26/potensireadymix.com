@@ -1174,5 +1174,19 @@
     "matchedTitle": "Cor Tangga Rumah: Panduan Lengkap, Biaya, dan Tips Memilih Jasa Terbaik",
     "taggedAt": "2026-11-27T15:48:14.949Z",
     "algoVersion": 2
+  },
+  "garasi cor minimalis": {
+    "reason": "similar to existing article",
+    "matchedFile": "garasi-cor-dak.md",
+    "matchedTitle": "Garasi Cor Dak: Solusi Kuat dan Tahan Lama untuk Ruang Parkir Anda",
+    "taggedAt": "2026-11-29T14:44:21.371Z",
+    "algoVersion": 2
+  },
+  "garasi dak cor": {
+    "reason": "similar to existing article",
+    "matchedFile": "garasi-cor-dak.md",
+    "matchedTitle": "Garasi Cor Dak: Solusi Kuat dan Tahan Lama untuk Ruang Parkir Anda",
+    "taggedAt": "2026-11-29T14:44:21.372Z",
+    "algoVersion": 2
   }
 }
