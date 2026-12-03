@@ -98,7 +98,6 @@ harga dak keraton per m2
 harga dak rumah
 harga dak rumah per meter
 harga dak rumah per meter persegi
-harga kawat cor bangunan
 harga ngecor dak rumah
 harga ngecor rumah
 harga ngecor rumah per meter
@@ -106,8 +105,6 @@ harga ngedak per m2
 harga ngedak per meter
 harga ngedak rumah
 harga per meter dak beton
-harga timba bangunan
-hitungan cor dak
 hitungan dak rumah
 hitungan ngecor rumah
 jenis dak rumah
