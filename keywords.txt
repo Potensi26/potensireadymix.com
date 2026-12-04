@@ -105,9 +105,6 @@ harga ngedak per m2
 harga ngedak per meter
 harga ngedak rumah
 harga per meter dak beton
-hitungan dak rumah
-hitungan ngecor rumah
-jenis dak rumah
 ketebalan cor dak
 ketebalan cor dak bondek
 ketebalan cor dak rumah
