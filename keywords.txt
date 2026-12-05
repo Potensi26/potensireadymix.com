@@ -105,11 +105,9 @@ harga ngedak per m2
 harga ngedak per meter
 harga ngedak rumah
 harga per meter dak beton
-ketebalan cor dak
 ketebalan cor dak bondek
 ketebalan cor dak rumah
 kusen cor beton
-kusen cor minimalis
 membuat dak rumah
 membuat dak rumah dengan bondek
 menghitung biaya cor dak rumah
@@ -118,7 +116,6 @@ meningkat rumah tanpa cor
 ngecor dak rumah
 ngecor halaman rumah
 ngecor rumah murah
-ngecor rumah praktis
 ngecor rumah saat hujan
 ngedak pakai hebel
 ngedak rumah biaya murah
