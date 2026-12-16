@@ -403,7 +403,17 @@
     "/blog/biaya-buat-dak-beton/",
     "/blog/biaya-buat-dak-per-meter/",
     "/blog/biaya-buat-tangga-cor/",
-    "/blog/biaya-cor-bangunan-per-meter/"
+    "/blog/biaya-cor-bangunan-per-meter/",
+    "/blog/beton-site-mix/",
+    "/blog/biaya-cor-dak-3x6/",
+    "/blog/biaya-cor-dak-6x6/",
+    "/blog/biaya-cor-dak-per-meter-persegi/",
+    "/blog/biaya-dak-beton-per-meter/",
+    "/blog/biaya-dak-rumah-ukuran-6x12/",
+    "/blog/biaya-ngecor-halaman-rumah/",
+    "/blog/biaya-ngecor-rumah-per-meter/",
+    "/blog/biaya-ngedak-bondek-per-meter/",
+    "/blog/biaya-ngedak-cor/"
   ],
   "failed": {
     "/alat-berat/excavator-sumitomo/": 2,
@@ -776,12 +786,17 @@
     "/beton-cor-dan-jasa/temukan-pemasok-beton-kor-terpercaya/": 2,
     "/beton-cor-dan-jasa/vibrator-beton-kor-profesional-menjamin-beton-berkualitas/": 2,
     "/blog/angin2-rumah-cor/": 1,
-    "/blog/berapa-minimal-order-readymix/": 1,
-    "/blog/beton-b0-sama-dengan-k-berapa/": 1,
+    "/blog/berapa-minimal-order-readymix/": 2,
+    "/blog/beton-b0-sama-dengan-k-berapa/": 2,
     "/blog/beton-site-mix/": 1,
     "/blog/biaya-cor-dak-3x6/": 1,
-    "/blog/biaya-cor-dak-4x4/": 1,
-    "/blog/biaya-cor-dak-4x6/": 1,
-    "/blog/biaya-cor-dak-6x10/": 1
+    "/blog/biaya-cor-dak-4x4/": 2,
+    "/blog/biaya-cor-dak-4x6/": 2,
+    "/blog/biaya-cor-dak-6x10/": 2,
+    "/blog/biaya-cor-dak-6x7/": 1,
+    "/blog/biaya-cor-dak-ukuran-5x10/": 1,
+    "/blog/biaya-cor-halaman-rumah/": 1,
+    "/blog/biaya-dak-rumah/": 1,
+    "/blog/biaya-ngecor-ukuran-6x6/": 1
   }
 }
