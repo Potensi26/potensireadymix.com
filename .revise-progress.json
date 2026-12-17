@@ -413,7 +413,18 @@
     "/blog/biaya-ngecor-halaman-rumah/",
     "/blog/biaya-ngecor-rumah-per-meter/",
     "/blog/biaya-ngedak-bondek-per-meter/",
-    "/blog/biaya-ngedak-cor/"
+    "/blog/biaya-ngedak-cor/",
+    "/blog/biaya-cor-dak-6x7/",
+    "/blog/biaya-cor-halaman-rumah/",
+    "/blog/biaya-dak-rumah/",
+    "/blog/biaya-ngecor-ukuran-6x6/",
+    "/blog/biaya-ngedak-per-m2/",
+    "/blog/biaya-ngedak-rumah/",
+    "/blog/biaya-pembuatan-dak-beton-per-m2/",
+    "/blog/borongan-cor-dak/",
+    "/blog/cara-membuat-cor-dak-beton/",
+    "/blog/cara-menghitung-biaya-ngecor-rumah/",
+    "/blog/cara-menghitung-volume-cor-lantai/"
   ],
   "failed": {
     "/alat-berat/excavator-sumitomo/": 2,
@@ -794,9 +805,17 @@
     "/blog/biaya-cor-dak-4x6/": 2,
     "/blog/biaya-cor-dak-6x10/": 2,
     "/blog/biaya-cor-dak-6x7/": 1,
-    "/blog/biaya-cor-dak-ukuran-5x10/": 1,
+    "/blog/biaya-cor-dak-ukuran-5x10/": 2,
     "/blog/biaya-cor-halaman-rumah/": 1,
     "/blog/biaya-dak-rumah/": 1,
-    "/blog/biaya-ngecor-ukuran-6x6/": 1
+    "/blog/biaya-ngecor-ukuran-6x6/": 1,
+    "/blog/biaya-ngedak-rumah-ukuran-4x6/": 1,
+    "/blog/biaya-ngedak-ukuran-3x3/": 1,
+    "/blog/campuran-beton-b0-manual/": 1,
+    "/blog/campuran-cor-dak-rumah/": 1,
+    "/blog/cara-membuat-cor-halaman-rumah/": 1,
+    "/blog/cara-membuat-dak-hebel/": 1,
+    "/blog/cara-menghitung-kebutuhan-beton-cor/": 1,
+    "/blog/cara-menghitung-ngecor-rumah/": 1
   }
 }
