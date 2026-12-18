@@ -424,7 +424,14 @@
     "/blog/borongan-cor-dak/",
     "/blog/cara-membuat-cor-dak-beton/",
     "/blog/cara-menghitung-biaya-ngecor-rumah/",
-    "/blog/cara-menghitung-volume-cor-lantai/"
+    "/blog/cara-menghitung-volume-cor-lantai/",
+    "/blog/cara-menghitung-kebutuhan-beton-cor/",
+    "/blog/cara-menghitung-ngecor-rumah/",
+    "/blog/cara-meningkat-rumah-tanpa-cor/",
+    "/blog/cor-beton-berapa-lama-kering/",
+    "/blog/cor-dak-paling-murah/",
+    "/blog/cor-site-mix/",
+    "/blog/cor-tangga-rumah/"
   ],
   "failed": {
     "/alat-berat/excavator-sumitomo/": 2,
@@ -809,13 +816,20 @@
     "/blog/biaya-cor-halaman-rumah/": 1,
     "/blog/biaya-dak-rumah/": 1,
     "/blog/biaya-ngecor-ukuran-6x6/": 1,
-    "/blog/biaya-ngedak-rumah-ukuran-4x6/": 1,
-    "/blog/biaya-ngedak-ukuran-3x3/": 1,
-    "/blog/campuran-beton-b0-manual/": 1,
-    "/blog/campuran-cor-dak-rumah/": 1,
-    "/blog/cara-membuat-cor-halaman-rumah/": 1,
-    "/blog/cara-membuat-dak-hebel/": 1,
+    "/blog/biaya-ngedak-rumah-ukuran-4x6/": 2,
+    "/blog/biaya-ngedak-ukuran-3x3/": 2,
+    "/blog/campuran-beton-b0-manual/": 2,
+    "/blog/campuran-cor-dak-rumah/": 2,
+    "/blog/cara-membuat-cor-halaman-rumah/": 2,
+    "/blog/cara-membuat-dak-hebel/": 2,
     "/blog/cara-menghitung-kebutuhan-beton-cor/": 1,
-    "/blog/cara-menghitung-ngecor-rumah/": 1
+    "/blog/cara-menghitung-ngecor-rumah/": 1,
+    "/blog/concrete-pump-portable/": 1,
+    "/blog/cor-coran-rumah/": 1,
+    "/blog/cor-dak-dengan-bondek/": 1,
+    "/blog/cor-dak-keraton/": 1,
+    "/blog/cor-jalan-beton-pakai-wiremesh/": 1,
+    "/blog/cor-rumah-dengan-bondek/": 1,
+    "/blog/cp-long-boom/": 1
   }
 }
