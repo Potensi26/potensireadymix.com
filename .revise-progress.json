@@ -442,7 +442,21 @@
     "/blog/harga-ember-bangunan/",
     "/blog/harga-kawat-cor-bangunan/",
     "/blog/harga-readymix-k225-per-m3/",
-    "/blog/harga-readymix-k250-per-m3/"
+    "/blog/harga-readymix-k250-per-m3/",
+    "/blog/dak-rumah-pakai-bondek/",
+    "/blog/harga-beton-precast-ruspin/",
+    "/blog/harga-bondek-bangunan/",
+    "/blog/harga-readymix-k300-per-m3/",
+    "/blog/harga-readymix-k350-per-m3/",
+    "/blog/harga-sewa-pompa-beton-per-kubik/",
+    "/blog/harga-timba-bangunan/",
+    "/blog/hargaxsite-hargatoto/",
+    "/blog/hitungan-cor-dak/",
+    "/blog/hitungan-ngecor-rumah/",
+    "/blog/jasa-bangun-rumah-kramat-jati/",
+    "/blog/jasa-bangun-rumah-pancoran/",
+    "/blog/jasa-cor-beton/",
+    "/blog/jasa-pengecoran-kolam-renang/"
   ],
   "failed": {
     "/alat-berat/excavator-sumitomo/": 2,
@@ -843,10 +857,13 @@
     "/blog/cor-rumah-dengan-bondek/": 1,
     "/blog/cp-long-boom/": 1,
     "/blog/dak-rumah-pakai-bondek/": 1,
-    "/blog/garasi-cor-dak/": 1,
+    "/blog/garasi-cor-dak/": 2,
     "/blog/harga-beton-precast-ruspin/": 1,
     "/blog/harga-bondek-bangunan/": 1,
-    "/blog/harga-dak-per-m2/": 1,
-    "/blog/harga-mobil-pompa-beton/": 1
+    "/blog/harga-dak-per-m2/": 2,
+    "/blog/harga-mobil-pompa-beton/": 2,
+    "/blog/harga-sewa-concrete-pump-per-hari/": 1,
+    "/blog/hitungan-dak-rumah/": 1,
+    "/blog/jasa-pengecoran-jalan-beton/": 1
   }
 }
